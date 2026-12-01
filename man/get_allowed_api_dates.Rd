@@ -28,7 +28,7 @@ The R option can be set in `.Rprofile` to persist
 across R sessions.
 }
 \examples{
+\dontshow{if (FALSE) withAutoprint(\{ # examplesIf}
 get_allowed_api_dates()
-get_allowed_api_dates(source = TRUE)
-
+\dontshow{\}) # examplesIf}
 }

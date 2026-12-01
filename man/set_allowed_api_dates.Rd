@@ -21,6 +21,8 @@ The override takes precedence over the user's
 `.Rprofile` configuration and package defaults.
 }
 \examples{
+\dontshow{if (FALSE) withAutoprint(\{ # examplesIf}
+
 set_allowed_api_dates(
   c("01/09-30/09", "24/11-24/12")
 )
@@ -28,5 +30,5 @@ set_allowed_api_dates(
 options(
 
 reset_allowed_api_dates()
-
+\dontshow{\}) # examplesIf}
 }

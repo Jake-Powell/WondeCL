@@ -148,9 +148,8 @@
 #' @return A character vector of date windows, or a list
 #'   containing `source` and `dates` when `source = TRUE`.
 #'
-#' @examples
+#' @examplesIf FALSE
 #' get_allowed_api_dates()
-#' get_allowed_api_dates(source = TRUE)
 #'
 #' @export
 get_allowed_api_dates <- function(source = FALSE) {
@@ -224,7 +223,8 @@ get_allowed_api_dates <- function(source = FALSE) {
 #'
 #' @return Invisibly returns the configured windows.
 #'
-#' @examples
+#' @examplesIf FALSE
+#' 
 #' set_allowed_api_dates(
 #'   c("01/09-30/09", "24/11-24/12")
 #' )

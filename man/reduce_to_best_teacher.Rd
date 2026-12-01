@@ -102,6 +102,7 @@ Other class_list:
 \code{\link{add_student_to_school_class}()},
 \code{\link{clean_teacher_names}()},
 \code{\link{create_school_blanks}()},
+\code{\link{extract_class_list_classes_groups}()},
 \code{\link{produce_class_lists}()},
 \code{\link{remove_class}()},
 \code{\link{remove_school_from_class_list}()},

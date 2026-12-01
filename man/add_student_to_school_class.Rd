@@ -42,6 +42,7 @@ Add a student to an existing school class
 Other class_list: 
 \code{\link{clean_teacher_names}()},
 \code{\link{create_school_blanks}()},
+\code{\link{extract_class_list_classes_groups}()},
 \code{\link{produce_class_lists}()},
 \code{\link{reduce_to_best_teacher}()},
 \code{\link{remove_class}()},
