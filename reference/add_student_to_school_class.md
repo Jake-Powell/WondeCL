@@ -58,6 +58,7 @@ Updated data frame using the configured column names.
 Other class_list:
 [`clean_teacher_names()`](https://Jake-Powell.github.io/WondeCL/reference/clean_teacher_names.md),
 [`create_school_blanks()`](https://Jake-Powell.github.io/WondeCL/reference/create_school_blanks.md),
+[`extract_class_list_classes_groups()`](https://Jake-Powell.github.io/WondeCL/reference/extract_class_list_classes_groups.md),
 [`produce_class_lists()`](https://Jake-Powell.github.io/WondeCL/reference/produce_class_lists.md),
 [`reduce_to_best_teacher()`](https://Jake-Powell.github.io/WondeCL/reference/reduce_to_best_teacher.md),
 [`remove_class()`](https://Jake-Powell.github.io/WondeCL/reference/remove_class.md),

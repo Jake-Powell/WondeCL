@@ -32,13 +32,7 @@ A character vector of date windows, or a list containing \`source\` and
 ## Examples
 
 ``` r
+if (FALSE) {
 get_allowed_api_dates()
-#> character(0)
-get_allowed_api_dates(source = TRUE)
-#> $source
-#> [1] "package defaults"
-#> 
-#> $dates
-#> character(0)
-#> 
+}
 ```

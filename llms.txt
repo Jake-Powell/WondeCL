@@ -63,8 +63,7 @@ devtools::install_github('Jake-Powell/WondeCL')
 - [`extract_class_list()`](https://Jake-Powell.github.io/WondeCL/reference/extract_class_list.md)
   : Extract a subject-specific class list from Wonde API data
 - [`extract_class_list_classes_groups()`](https://Jake-Powell.github.io/WondeCL/reference/extract_class_list_classes_groups.md)
-  : Extract class lists for schools using class or registration group
-  structures
+  : Extract class lists using classes or registration groups
 - [`extract_field_across_schools()`](https://Jake-Powell.github.io/WondeCL/reference/extract_field_across_schools.md)
   : Extract distinct values across schools for a specified field
 - [`extract_group_names_across_schools()`](https://Jake-Powell.github.io/WondeCL/reference/extract_group_names_across_schools.md)
